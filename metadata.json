@@ -1,0 +1,8 @@
+{
+  "name": "Remix DABACO OIL — Dầu đậu nành Coba",
+  "description": "Website giới thiệu sản phẩm Dầu đậu nành cao cấp Coba và danh mục dầu ăn tiêu dùng của Công ty TNHH Dầu thực vật DABACO (DABACO OIL).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
